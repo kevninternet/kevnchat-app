@@ -1,0 +1,39 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Letter Shift Cipher">
+
+        <Preference
+            app:key="submit_cipher"
+            app:title="Save Cipher"
+            app:summary="Validate and save the new letter mappings" />
+
+        <EditTextPreference app:key="cipher_a" app:title="a =" app:defaultValue="a" />
+        <EditTextPreference app:key="cipher_b" app:title="b =" app:defaultValue="b" />
+        <EditTextPreference app:key="cipher_c" app:title="c =" app:defaultValue="c" />
+        <EditTextPreference app:key="cipher_d" app:title="d =" app:defaultValue="d" />
+        <EditTextPreference app:key="cipher_e" app:title="e =" app:defaultValue="e" />
+        <EditTextPreference app:key="cipher_f" app:title="f =" app:defaultValue="f" />
+        <EditTextPreference app:key="cipher_g" app:title="g =" app:defaultValue="g" />
+        <EditTextPreference app:key="cipher_h" app:title="h =" app:defaultValue="h" />
+        <EditTextPreference app:key="cipher_i" app:title="i =" app:defaultValue="i" />
+        <EditTextPreference app:key="cipher_j" app:title="j =" app:defaultValue="j" />
+        <EditTextPreference app:key="cipher_k" app:title="k =" app:defaultValue="k" />
+        <EditTextPreference app:key="cipher_l" app:title="l =" app:defaultValue="l" />
+        <EditTextPreference app:key="cipher_m" app:title="m =" app:defaultValue="m" />
+        <EditTextPreference app:key="cipher_n" app:title="n =" app:defaultValue="n" />
+        <EditTextPreference app:key="cipher_o" app:title="o =" app:defaultValue="o" />
+        <EditTextPreference app:key="cipher_p" app:title="p =" app:defaultValue="p" />
+        <EditTextPreference app:key="cipher_q" app:title="q =" app:defaultValue="q" />
+        <EditTextPreference app:key="cipher_r" app:title="r =" app:defaultValue="r" />
+        <EditTextPreference app:key="cipher_s" app:title="s =" app:defaultValue="s" />
+        <EditTextPreference app:key="cipher_t" app:title="t =" app:defaultValue="t" />
+        <EditTextPreference app:key="cipher_u" app:title="u =" app:defaultValue="u" />
+        <EditTextPreference app:key="cipher_v" app:title="v =" app:defaultValue="v" />
+        <EditTextPreference app:key="cipher_w" app:title="w =" app:defaultValue="w" />
+        <EditTextPreference app:key="cipher_x" app:title="x =" app:defaultValue="x" />
+        <EditTextPreference app:key="cipher_y" app:title="y =" app:defaultValue="y" />
+        <EditTextPreference app:key="cipher_z" app:title="z =" app:defaultValue="z" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
